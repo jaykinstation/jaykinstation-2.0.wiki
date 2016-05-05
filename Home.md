@@ -5,4 +5,4 @@ Rules for contribution:
 * Don't selfmerge your stuff without checking with other contributors first. Generally get Shaps' approval first.
 * Compile and test your changes before making a pull request to make sure they work.
 * Don't PR outright obscene stuff, take it somewhat seriously.
-* don't be shaps
+* Uses tabs like a non-plebian
